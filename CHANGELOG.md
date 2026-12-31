@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1] - 2026-12-31
+
+### Security
+- Update the development dependency tree to fix the open domutils, postcss-selector-parser, and minimatch advisories reported by Dependabot.
+- Update glob and LiveReload's ws dependency to address additional advisories found by a fresh npm audit.
+- Require patched domutils releases and scope the ws override to LiveReload's existing major version.
+
 ## [1.7.0] - 2026-11-16
 
 ### Added
